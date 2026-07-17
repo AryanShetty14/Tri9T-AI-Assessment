@@ -1,0 +1,6 @@
+.env
+tri9t.db
+__pycache__/
+*.pyc
+uploads/
+.vscode/
