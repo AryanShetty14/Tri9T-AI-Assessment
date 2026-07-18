@@ -1,30 +1,40 @@
 # AI Document Intelligence Backend
 
-A FastAPI backend that ingests PDF documents, versions them, indexes their content, and answers questions using Google Gemini.
+A FastAPI-based backend that ingests PDF documents, builds a hierarchical document structure, supports document versioning and search, and generates AI-powered QA test cases using Google Gemini.
 
-## Features
+## Features:
+- PDF document ingestion
+- Hierarchical document parsing
+- Document versioning
+- Browse document hierarchy
+- Search document content
+- Version-pinned selections
+- AI-powered QA generation using Google Gemini
 
--> PDF ingestion
--> Document versioning
--> Hierarchical document parsing
--> Semantic search
--> Selection creation
--> Retrieval-Augmented Generation (RAG)
+## Tech Stack:
+- FastAPI
+- Python
+- SQLAlchemy
+- SQLite
+- Google Gemini
+- PyMuPDF
+- Pydantic
 
-## Tech Stack
-
--> FastAPI
--> SQLAlchemy
--> SQLite
--> Google Gemini
--> Python
-
-## Installation
+## Installation:
 pip install -r requirements.txt
 
-
-## Run
+## Run:
 python -m uvicorn app.main:app --reload
 
-## Open:
+## Open Swagger UI:
 http://127.0.0.1:8000/docs
+
+## API Workflow:
+PDF -> Ingest -> Browse -> Search -> Selection -> Generate
+
+## API Endpoints:
+- POST (`/ingest`) : Upload and parse a PDF document 
+- GET (`/browse`) : Browse the document hierarchy 
+- GET (`/search`) : Search headings and document content 
+- POST (`/selection`) : Create a version-pinned selection 
+- POST (`/generate`) : Generate AI-powered QA test cases 
